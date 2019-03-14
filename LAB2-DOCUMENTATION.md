@@ -87,7 +87,7 @@ After comparing the data before and after EDA we find that there was no noticeab
 
 ### Question 2(b):
 ![](https://github.com/VineethDvv/Python-Lab-2/blob/master/lab2%20screenshots/task_2_b_output.PNG)
-
+![](https://github.com/VineethDvv/Python-Lab-2/blob/master/lab2%20screenshots/task_2_b_output_graph.PNG)
 ### Question 3:
 ### Tokenization & Lemmatization:
 ![](https://github.com/VineethDvv/Python-Lab-2/blob/master/lab2%20screenshots/task_3_output_lemmatization.PNG)
