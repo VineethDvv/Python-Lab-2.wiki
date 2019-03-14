@@ -1,2 +1,0 @@
-
-LAB 2 WIKI
